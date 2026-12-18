@@ -1,0 +1,11 @@
+node_modules/
+dist/
+android/
+ios/
+.env
+.env.local
+.DS_Store
+*.keystore
+*.jks
+worker/.wrangler/
+worker/node_modules/
